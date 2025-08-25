@@ -1,0 +1,55 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+.title {
+  margin: 20px;
+  color: #333;
+}
+.search-container {
+  margin: 20px;
+}
+input {
+  padding: 10px;
+  width: 250px;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+button {
+  padding: 10px 15px;
+  margin-left: 5px;
+  background: #db5a0a;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #db5a0a;
+}
+.meal-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 15px;
+}
+.meal-card {
+  border: 1px solid gray;
+  padding: 10px;
+  width: 200px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+.meal-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+.details-container {
+  margin: 20px;
+  padding: 20px;
+}
